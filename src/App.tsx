@@ -162,7 +162,7 @@ export default function App() {
                 Nirjhar Sarkar
               </h1>
               <p className="text-sm text-neutral-500 dark:text-neutral-400">
-                Software Engineer • Distributed Systems & AI Systems
+                Support Engineer • Backend, Integrations & AI Systems
               </p>
             </div>
           </div>
@@ -192,10 +192,10 @@ export default function App() {
         {/* Intro Section */}
         <section className="mb-14 space-y-4 text-neutral-700 dark:text-neutral-300 leading-relaxed text-[15px]">
           <p>
-            I am a software engineer focused on <strong>distributed systems</strong>, <strong>AI agent infrastructure</strong>, and <strong>performant web applications</strong>.
+            I am a Support Engineer at <strong>Zenith Partners Inc.</strong>, working with backend services and integrations. My independent projects focus on <strong>distributed systems</strong>, <strong>AI developer tooling</strong>, and <strong>web applications</strong>.
           </p>
           <p>
-            Currently architecting high-concurrency Go backends, event-driven pipelines, and agent-agnostic control planes like{' '}
+            Outside work, I build Go backends, event-driven pipelines, and local developer tools like{' '}
             <a 
               href="https://github.com/Taki7980/Ai-workflow-V3" 
               target="_blank" 
@@ -459,7 +459,7 @@ export default function App() {
               <GithubIcon />
             </a>
             <a 
-              href="https://www.linkedin.com/in/nirjhar-sarkar/" 
+              href="https://www.linkedin.com/in/nirjhar-sarkar7980/" 
               target="_blank" 
               rel="noreferrer"
               className="hover:text-neutral-900 dark:hover:text-neutral-100 transition"
